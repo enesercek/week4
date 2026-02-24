@@ -1,0 +1,81 @@
+A=[
+[{
+    'isim':'ayberk',
+    'yaş':20,
+    'cinsiyet':'erkek'
+},
+{
+    'isim':'nergiz',
+    'yaş':20,
+    'cinsiyet':'kadın'
+}]
+[{
+    'isim':'enes',
+    'yaş':22,
+    'cinsiyet':'erkek'
+},
+{
+    'isim':'atakan',
+    'yaş':19,
+    'cinsiyet':'erkek'
+}]
+[{
+    'isim':'can',
+    'yaş':23,
+    'cinsiyet':'erkek'
+},
+{
+    'isim':'mehmet',
+    'yaş':18,
+    'cinsiyet':'erkek'
+}]
+[{
+    'isim':'irem',
+    'yaş':22,
+    'cinsiyet':'kadın'
+},
+{
+    'isim':'benan',
+    'yaş':19,
+    'cinsiyet':'kadın'
+}]
+]
+for i in A:
+    for j in i:
+        print(j['isim'])
+
+
+
+
+
+
+
+
+
+
+
+
+class ucan:
+    def __init__(self,ucak_tipi):
+        self.ucak_tipi=ucak_tipi
+        self.konumz=0
+    def havalan(self):
+        if self.konumz==0:
+            print(self.ucak_tipi+'yerden havalandı')
+
+        elif self.konumz<1000:
+            print(self.ucak_tipi + 'yükseliyor')
+        else:
+            print(self.ucak_tipi+'irtifada')
+        self.konumz += 100
+        
+        pass
+    def konum(self):
+        if self.konumz==0:
+            print(self.ucak_tipi + 'yerde')
+        elif self.konumz>1000:
+            print(self.ucak_tipi+'irtifada')
+        else:
+            print(self.ucak_tipi + 'yükseliyor')
+    def alcal(self):
+            pass
